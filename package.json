@@ -1,0 +1,22 @@
+{
+  "name": "playwright-ts-hybrid-framework",
+  "version": "1.0.0",
+  "description": "Senior-level Hybrid Playwright TypeScript Framework (UI + API + POM + Sharding + CI/CD)",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:smoke": "npx playwright test --grep @smoke",
+    "test:regression": "npx playwright test --grep @regression",
+    "test:hybrid": "npx playwright test --grep @hybrid",
+    "test:headed": "npx playwright test --headed",
+    "test:shard1": "npx playwright test --shard=1/2",
+    "test:shard2": "npx playwright test --shard=2/2",
+    "report:merge": "npx playwright merge-reports --reporter html ./blob-report",
+    "report:open": "npx playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.49.0",
+    "@types/node": "^22.0.0",
+    "dotenv": "^16.4.5",
+    "typescript": "^5.7.0"
+  }
+}
